@@ -1,0 +1,37 @@
+{
+  "verified": true,
+  "asOf": "2026-12-22",
+  "private": {
+    "basis": "Enterprise value / revenue, private SaaS acquisitions",
+    "smallDealThreshold": 50000000,
+    "smallDeals": { "label": "deals under $50M", "p25": 2.3, "median": 3.3, "p75": 5.2, "deals": 153 },
+    "allDeals": { "label": "all deal sizes", "p25": 2.6, "median": 4.5, "p75": 7.2, "deals": 274 },
+    "period": "2015 to 2025"
+  },
+  "publicContext": {
+    "basis": "Enterprise value / next twelve months' revenue, public SaaS companies",
+    "date": "2026-12-18",
+    "overall": 4.2,
+    "buckets": [
+      { "label": "growing faster than 22%", "minGrowth": 22, "multiple": 13.2 },
+      { "label": "growing 15% to 22%", "minGrowth": 15, "multiple": 5.6 },
+      { "label": "growing slower than 15%", "minGrowth": null, "multiple": 2.8 }
+    ]
+  },
+  "positioning": {
+    "note": "Scepter Capital method, not data: count strengths and weaknesses; two or more net strengths = upper half of the range, two or more net weaknesses = lower half, otherwise the full range.",
+    "ruleOf40": { "strengthAtLeast": 40, "weaknessBelow": 20 },
+    "grr": { "strengthAtLeast": 90, "weaknessBelow": 85 },
+    "grossMargin": { "strengthAtLeast": 80, "weaknessBelow": 70 },
+    "concentration": { "strengthBelow": 15, "weaknessAbove": 45 },
+    "servicesShare": { "strengthAtMost": 15, "weaknessAbove": 30 }
+  },
+  "caveats": [
+    "Private deal multiples blend 2015 to 2025, including the 2021 peak.",
+    "The private data does not say whether revenue is trailing or run-rate; ARR is used here as the closest match."
+  ],
+  "sources": [
+    "Private SaaS deal multiples: Aventis Advisors analysis of Mergermarket and public deal data, 274 transactions 2015 to 2025 (published Aug 2026).",
+    "Public SaaS multiples: Clouded Judgement, EV / next-twelve-months revenue, Dec 18, 2026 (Bloomberg, PitchBook, company filings)."
+  ]
+}

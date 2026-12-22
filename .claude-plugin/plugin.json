@@ -1,0 +1,28 @@
+{
+  "name": "software-exit-agent",
+  "version": "0.1.0",
+  "description": "For software founders: what is my company worth, what is this unsolicited offer really worth, what will I take home, and how ready am I to sell. Runs locally; your numbers stay on your machine.",
+  "author": {
+    "name": "Scepter Capital",
+    "url": "https://www.sceptercapital.net"
+  },
+  "homepage": "https://github.com/Scepter-Capital/software-exit-agent",
+  "repository": "https://github.com/Scepter-Capital/software-exit-agent",
+  "license": "MIT",
+  "keywords": [
+    "m-and-a",
+    "valuation",
+    "saas",
+    "exit",
+    "unsolicited-offer",
+    "founders"
+  ],
+  "mcpServers": {
+    "software-exit-agent": {
+      "command": "node",
+      "args": [
+        "${CLAUDE_PLUGIN_ROOT}/mcp/server.js"
+      ]
+    }
+  }
+}

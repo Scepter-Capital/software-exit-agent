@@ -1,0 +1,52 @@
+{
+  "name": "software-exit-agent",
+  "version": "0.1.0",
+  "description": "Open-source AI agent for software founders: what is my company worth, how to evaluate an unsolicited offer, what you will take home, and how ready you are to sell.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Scepter Capital (https://www.sceptercapital.net)",
+  "homepage": "https://github.com/Scepter-Capital/software-exit-agent",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Scepter-Capital/software-exit-agent.git"
+  },
+  "bin": {
+    "software-exit-agent": "mcp/server.js",
+    "sea": "bin/sea.js"
+  },
+  "files": [
+    "src",
+    "mcp",
+    "bin",
+    "skills",
+    ".claude-plugin",
+    "scripts",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "check-sync": "node scripts/check-sync.js"
+  },
+  "keywords": [
+    "mergers-and-acquisitions",
+    "m-and-a",
+    "valuation",
+    "saas",
+    "saas-valuation",
+    "startup",
+    "exit-strategy",
+    "sell-my-business",
+    "unsolicited-offer",
+    "letter-of-intent",
+    "founders",
+    "ai-agent",
+    "claude",
+    "claude-code",
+    "mcp",
+    "mcp-server"
+  ]
+}

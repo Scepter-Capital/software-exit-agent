@@ -1,0 +1,14 @@
+{
+  "name": "scepter-capital",
+  "owner": {
+    "name": "Scepter Capital",
+    "url": "https://www.sceptercapital.net"
+  },
+  "plugins": [
+    {
+      "name": "software-exit-agent",
+      "source": "./",
+      "description": "For software founders: what is my company worth, what is this unsolicited offer really worth, what will I take home, and how ready am I to sell. Runs locally; your numbers stay on your machine."
+    }
+  ]
+}

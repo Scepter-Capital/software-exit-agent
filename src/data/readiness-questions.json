@@ -1,0 +1,103 @@
+{
+  "version": "v1",
+  "assessmentUrl": "https://www.sceptercapital.net/resources/sellers-readiness-assessment",
+  "note": "Mirrors the questions and answer options of the public Seller's Readiness Assessment, word for word. If the website changes, update this file and bump version.",
+  "questions": [
+    {
+      "id": 1, "factor": "Gross revenue retention", "short": "Kept recurring revenue", "kind": "driver", "judgment": false,
+      "question": "What share of last year's recurring revenue did you keep from existing customers, before any upsell?",
+      "options": ["Under 85%", "85 to 90%", "90 to 95%", "95% or more"],
+      "untracked": "I don't track this",
+      "why": "Retention is the first number buyers check. Revenue that stays is revenue they can count on after closing.",
+      "fix": "Track gross revenue retention monthly and dig into why each lost customer left."
+    },
+    {
+      "id": 2, "factor": "Rule of 40", "short": "Growth + EBITDA margin", "kind": "driver", "judgment": false,
+      "question": "For the last 12 months, add your ARR growth rate to your EBITDA margin. What do you get?",
+      "options": ["Under 20%", "20 to 40%", "40 to 60%", "60% or more"],
+      "untracked": "I don't track this",
+      "why": "Buyers pay more for companies that balance growth and profit. Below 40, they pay less for each point of growth.",
+      "fix": "Decide whether you are leaning on growth or profit, and cut spend that delivers neither."
+    },
+    {
+      "id": 3, "factor": "Gross margin", "short": "Gross margin", "kind": "driver", "judgment": false,
+      "question": "What is your gross margin after the direct cost to deliver?",
+      "options": ["Under 70%", "70 to 80%", "80 to 90%", "90% or more"],
+      "untracked": "I don't track this",
+      "why": "Gross margin shows how much of each dollar is true software economics. Low margins read as a services business.",
+      "fix": "Separate hosting, support and onboarding costs, and find what can be automated or priced."
+    },
+    {
+      "id": 4, "factor": "Contracted recurring revenue", "short": "Main revenue source", "kind": "driver", "judgment": false,
+      "question": "Where does most of your revenue come from?",
+      "options": ["Licences, maintenance or services", "Usage or transaction fees", "Monthly subscriptions", "Annual or multi-year subscriptions"],
+      "untracked": null,
+      "why": "Revenue locked in by contract is worth more than revenue you have to win again every month.",
+      "fix": "Offer annual and multi-year terms, and move monthly customers onto them at renewal."
+    },
+    {
+      "id": 5, "factor": "Embedded product", "short": "If your product switched off", "kind": "driver", "judgment": true,
+      "question": "If your product switched off tomorrow, what would your customers do?",
+      "options": ["Switch to an alternative with little disruption", "Feel it, but replace you within a few months", "Face a major project to replace you", "Stop operating. You run a core workflow and hold their data"],
+      "untracked": null,
+      "why": "The harder you are to rip out, the more a buyer trusts your revenue to stay.",
+      "fix": "Deepen integrations and workflows so your product sits at the center of how customers operate."
+    },
+    {
+      "id": 6, "factor": "Competitive position", "short": "Why you win or lose", "kind": "driver", "judgment": true,
+      "question": "When you win or lose a deal, how well do you know why?",
+      "options": ["Not really. It varies deal to deal", "I have a sense, but nothing is tracked", "We track it informally for most deals", "Win/loss is tracked by segment and competitor"],
+      "untracked": null,
+      "why": "Buyers want to hear in one sentence why customers pick you, and see evidence behind it.",
+      "fix": "Record a win/loss reason in your CRM for every closed deal, by segment and competitor."
+    },
+    {
+      "id": 7, "factor": "Customer concentration", "short": "Top 10 customers' share", "kind": "destroyer", "judgment": false,
+      "question": "What share of your revenue comes from your top 10 customers?",
+      "options": ["Over 45%", "15 to 45%", "Under 15%"],
+      "untracked": "I don't track this",
+      "why": "When a few customers carry the business, buyers see one lost account as a hit to the whole company.",
+      "fix": "Grow the mid-tier customer base and lock top accounts into longer contracts."
+    },
+    {
+      "id": 8, "factor": "Services-heavy mix", "short": "Services share, last two years", "kind": "destroyer", "judgment": false,
+      "question": "Over the last two years, what has services and one-time revenue done as a share of your total revenue?",
+      "options": ["Grown as a share in both years", "Grown as a share in one year", "Held roughly steady", "Shrunk as a share"],
+      "untracked": "I don't track this",
+      "why": "Buyers value services and one-time revenue at a fraction of recurring software revenue.",
+      "fix": "Productize repeat services, price implementation separately, and grow subscription revenue faster."
+    },
+    {
+      "id": 9, "factor": "Cost base", "short": "Revenue per full-time employee", "kind": "destroyer", "judgment": false,
+      "question": "What is your total revenue divided by your full-time employees, counting full-time contractors?",
+      "options": ["Under $100K", "$100K to $175K", "$175K to $250K", "$250K or more"],
+      "untracked": "I don't track this",
+      "why": "Low revenue per employee tells a buyer the cost base is bloated or the business is labor-heavy.",
+      "fix": "Review roles that do not drive revenue or product, and automate repetitive work."
+    },
+    {
+      "id": 10, "factor": "Founder dependency", "short": "If you stepped away 90 days", "kind": "destroyer", "judgment": true,
+      "question": "If you stepped away for 90 days, what would happen?",
+      "options": ["Sales, product and key accounts would stall", "Day to day would run, but big decisions would wait for me", "Leaders run their functions. A few key accounts still need me", "The business would run without me"],
+      "untracked": null,
+      "why": "If the business depends on you, buyers worry the revenue walks out the door when you do.",
+      "fix": "Document the sales process, hand key accounts to others, and build a second layer of leadership."
+    },
+    {
+      "id": 11, "factor": "Trends", "short": "Retention, growth, margin trend", "kind": "destroyer", "judgment": false,
+      "question": "Over the last two years, how have your retention, growth and margin moved?",
+      "options": ["Two or more have slipped", "One has slipped", "None slipped", "All three improved"],
+      "untracked": "I don't track them over time",
+      "why": "Buyers price the direction of travel. Strong numbers heading the wrong way get discounted.",
+      "fix": "Find the cause of any slipping metric and show a plan, with early results, to turn it around."
+    },
+    {
+      "id": 12, "factor": "Defensible numbers", "short": "Rebuild metrics from source", "kind": "destroyer", "judgment": true,
+      "question": "If a buyer asked you to rebuild every metric from source data, how would it go?",
+      "options": ["Several figures would not hold up", "Most would, with gaps or unexplained quarters", "All would, but it would take weeks", "All would. We reconcile and document monthly"],
+      "untracked": null,
+      "why": "Buyers assume the worst about any number you cannot back up from source data.",
+      "fix": "Reconcile your metrics to your books every month and keep a short note on how each is calculated."
+    }
+  ]
+}
