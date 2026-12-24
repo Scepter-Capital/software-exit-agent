@@ -9,6 +9,14 @@
       "name": "software-exit-agent",
       "source": "./",
       "description": "For software founders: what is my company worth, what is this unsolicited offer really worth, what will I take home, and how ready am I to sell. Runs locally; your numbers stay on your machine."
+    },
+    {
+      "name": "cash-flow-forecast",
+      "source": {
+        "source": "github",
+        "repo": "Scepter-Capital/cash-flow-forecast-agent"
+      },
+      "description": "A rolling 13-week cash flow forecast that builds itself from QuickBooks, NetSuite, Stripe or exported files. Ask \"can I make payroll in week 6?\". Runs on your computer; your financial data stays there."
     }
   ]
 }

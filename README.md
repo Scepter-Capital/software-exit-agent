@@ -55,6 +55,8 @@ You don't need to know what GRR or EBITDA means. The agent:
 /plugin install software-exit-agent@scepter-capital
 ```
 
+The Scepter Capital catalogue also has the [Cash Flow Forecast Agent](https://github.com/Scepter-Capital/cash-flow-forecast-agent), a 13-week cash flow forecast that builds itself from your books: `/plugin install cash-flow-forecast@scepter-capital`.
+
 Then just ask: *"I got an offer for my company, can you help me understand it?"*
 
 ### Claude Desktop, Cursor and other MCP clients
